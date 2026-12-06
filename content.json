@@ -12,8 +12,10 @@
     { "title": "Une approche globale", "text": "Alimentation, sommeil, stress, émotions : on regarde l'ensemble pour comprendre ce qui se joue en profondeur." },
     { "title": "Vers votre autonomie", "text": "Mon but : vous transmettre des clés simples pour prendre soin de vous, durablement et par vous-même." }
   ],
-  "highlightTitle": "Végétaliser son assiette, sereinement",
-  "highlight": "C'est ma spécialité. Vous souhaitez réduire les produits d'origine animale, ou vous êtes déjà végétarien·ne ou végan·e et voulez une alimentation équilibrée, gourmande et sans carences ? Je vous accompagne de A à Z : de votre assiette à votre digestion, en passant par la gestion du stress. Avec des idées concrètes et des recettes.",
+  "specialties": [
+    { "title": "Endométriose", "text": "L'endométriose touche une personne sur dix. Je propose un accompagnement doux en complément du suivi médical : alimentation anti-inflammatoire, gestion du stress, réflexologie, massages. Des outils concrets pour mieux vivre au quotidien, dans votre corps." },
+    { "title": "Végétaliser son assiette", "text": "Vous souhaitez réduire les produits d'origine animale — ou vous êtes déjà végétarien·ne ou végan·e et voulez une alimentation équilibrée, gourmande et sans carences ? Je vous accompagne de A à Z : assiette, digestion, gestion du stress. Avec des idées concrètes et des recettes." }
+  ],
   "steps": [
     { "title": "Le bilan de vitalité", "text": "1h30 en cabinet ou en visio pour faire connaissance : votre demande, votre hygiène de vie, votre alimentation, votre sommeil, votre niveau de stress." },
     { "title": "Votre programme personnalisé", "text": "Sous 48 heures, vous recevez par e-mail des conseils concrets, adaptés à vos besoins et à vos convictions." },
@@ -27,9 +29,9 @@
     { "category": "Soins du corps", "title": "Réflexologie énergétique chinoise", "description": "Stimulation des zones réflexes des pieds, des mains ou du visage, complétée par de la digitopuncture. Un vrai moment de lâcher-prise.", "duration": "1h · en cabinet", "price": "70 €", "image": "" },
     { "category": "Soins du corps", "title": "Massage Amma assis", "description": "Massage japonais pratiqué habillé·e, sur chaise ergonomique : dos, épaules, bras, nuque, tête. Vous en ressortez à la fois détendu·e et dynamisé·e.", "duration": "20 min · en cabinet ou en entreprise", "price": "25 €", "image": "" },
     { "category": "Soins du corps", "title": "Massage californien", "description": "Massage enveloppant à l'huile, aux longs mouvements fluides, pour une détente profonde du corps et de l'esprit.", "duration": "en cabinet", "price": "Sur demande", "image": "" },
-    { "category": "Combinés", "title": "Suivi naturopathie & réflexologie", "description": "Le point sur votre programme d'hygiène de vie, puis une séance de réflexologie plantaire, palmaire ou du visage.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
-    { "category": "Combinés", "title": "Suivi naturopathie & Amma assis", "description": "Le point sur votre programme d'hygiène de vie, puis un massage Amma assis pour relâcher les tensions.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
-    { "category": "Combinés", "title": "Amma assis & réflexologie palmaire", "description": "Le combo gagnant pour être détendu·e jusqu'au bout des doigts, sur chaise ergonomique.", "duration": "1h · en cabinet", "price": "60 €", "image": "" }
+    { "category": "Packages", "title": "Suivi naturopathie & réflexologie", "description": "Le point sur votre programme d'hygiène de vie, puis une séance de réflexologie plantaire, palmaire ou du visage.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
+    { "category": "Packages", "title": "Suivi naturopathie & Amma assis", "description": "Le point sur votre programme d'hygiène de vie, puis un massage Amma assis pour relâcher les tensions.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
+    { "category": "Packages", "title": "Amma assis & réflexologie palmaire", "description": "Le combo gagnant pour être détendu·e jusqu'au bout des doigts, sur chaise ergonomique.", "duration": "1h · en cabinet", "price": "60 €", "image": "" }
   ],
   "testimonials": [
     { "name": "Mathilde", "text": "Super séance en ligne avec Hélène, qui est très à l'écoute et bienveillante. Elle m'a donné plein de bons conseils et des idées de recettes pour équilibrer au mieux mon alimentation végétarienne, ainsi que des solutions pour prévenir mes allergies printanières et des conseils pour gérer mon anxiété." },

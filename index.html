@@ -60,12 +60,13 @@
   .values h3::before { content:"✿ "; color:var(--clay); }
   .values p { margin:0; color:var(--muted); }
 
-  .highlight { background:var(--sage-dark); color:#f6f1e7; border-radius:28px; padding:clamp(2rem, 6vw, 4.5rem); display:grid; grid-template-columns:auto 1fr; gap:3rem; align-items:center; }
-  .highlight .eyebrow { color:#e9c9a8; }
-  .highlight p { margin:1rem 0 1.8rem; font-size:1.1rem; opacity:.92; }
-  .highlight .btn { background:#f6f1e7; color:var(--ink); }
-  .highlight svg { width:120px; color:#cfd8bf; }
-  @media (max-width:720px) { .highlight { grid-template-columns:1fr; } .highlight svg { width:70px; } }
+  #specialites { scroll-margin-top:1.5rem; }
+  .specialties { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem; margin-top:3rem; }
+  .specialty { border-radius:28px; padding:clamp(1.8rem, 5vw, 3.5rem); color:#f6f1e7; }
+  .specialty:nth-child(odd) { background:var(--sage-dark); }
+  .specialty:nth-child(even) { background:var(--clay); }
+  .specialty h3 { font-size:1.5rem; margin-bottom:.9rem; font-weight:normal; line-height:1.2; }
+  .specialty p { margin:0; font-size:1.05rem; opacity:.93; line-height:1.65; }
 
   .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:2rem; counter-reset:step; list-style:none; padding:0; margin:0; }
   .steps li { counter-increment:step; position:relative; padding-top:3.4rem; }
@@ -126,7 +127,7 @@
   <nav>
     <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 15c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg><span><span id="brand"></span><small id="title"></small></span></a>
     <ul>
-      <li><a href="#approche">Approche</a></li>
+      <li><a href="#specialites">Spécialités</a></li>
       <li><a href="#soins">Soins & tarifs</a></li>
       <li><a href="#temoignages">Témoignages</a></li>
       <li><a href="#a-propos">À propos</a></li>
@@ -158,16 +159,12 @@
     <div class="values" id="values"></div>
   </section>
 
-  <section class="wrap" style="padding-top:1rem">
-    <div class="highlight">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><path d="M12 22V10"/><path d="M12 10C12 5 15.5 2 21 2c0 5-3.5 8-9 8z"/><path d="M12 14c0-3.5-3-6.5-9-6.5 0 3.5 3 6.5 9 6.5z"/></svg>
-      <div>
-        <div class="eyebrow">Ma spécialité</div>
-        <h2 id="highlightTitle"></h2>
-        <p id="highlight"></p>
-        <a class="btn booking" hidden>Réserver un bilan alimentation</a>
-      </div>
+  <section id="specialites" class="wrap">
+    <div class="center">
+      <div class="eyebrow">Spécialités</div>
+      <h2>Mes domaines d'expertise</h2>
     </div>
+    <div class="specialties" id="specialties"></div>
   </section>
 
   <section class="wrap">
@@ -241,7 +238,7 @@ fetch('content.json', { cache: 'no-cache' }).then(r => r.json()).then(c => {
   const $ = id => document.getElementById(id);
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 
-  ['brand', 'title', 'heroTitle', 'intro', 'location', 'highlightTitle', 'highlight', 'aboutTitle', 'credentials', 'disclaimer']
+  ['brand', 'title', 'heroTitle', 'intro', 'location', 'aboutTitle', 'credentials', 'disclaimer']
     .forEach(k => { $(k).textContent = c[k] || ''; });
   $('footerBrand').textContent = c.brand;
   $('year').textContent = new Date().getFullYear();
@@ -262,6 +259,7 @@ fetch('content.json', { cache: 'no-cache' }).then(r => r.json()).then(c => {
 
   (c.values || []).forEach(v => { const d = el('div'); d.append(el('h3', v.title), el('p', v.text)); $('values').append(d); });
   (c.steps || []).forEach(s => { const li = el('li'); li.append(el('h3', s.title), el('p', s.text)); $('steps').append(li); });
+  (c.specialties || []).forEach(s => { const d = el('div', '', 'specialty'); d.append(el('h3', s.title), el('p', s.text)); $('specialties').append(d); });
   (c.about || '').split(/\n\s*\n/).forEach(t => $('about').append(el('p', t)));
 
   // Services grouped by category, in the order they appear

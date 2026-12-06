@@ -24,8 +24,13 @@ content:
         fields:
           - { name: title, label: "Titre", type: string }
           - { name: text, label: "Texte", type: text }
-      - { name: highlightTitle, label: "Ma spécialité — titre", type: string }
-      - { name: highlight, label: "Ma spécialité — texte", type: text }
+      - name: specialties
+        label: Spécialités (encadrés alternés)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: text, label: "Texte", type: text }
       - name: steps
         label: Comment ça se passe (étapes)
         type: object
@@ -42,7 +47,7 @@ content:
             label: Catégorie
             type: select
             options:
-              values: [Naturopathie, Soins du corps, Combinés]
+              values: [Naturopathie, Soins du corps, Packages]
           - { name: title, label: "Nom du soin", type: string }
           - { name: description, label: "Description", type: text }
           - { name: duration, label: "Durée et lieu (ex : 1h · cabinet ou visio)", type: string }
