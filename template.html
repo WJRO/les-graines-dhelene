@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Les Graines d'Hélène — Naturopathe à La Réunion et en visio</title>
-<meta name="description" content="Hélène Antunes, naturopathe, réflexologue et praticienne en massages Amma assis et californien. Spécialiste de l'alimentation végétale. À La Réunion et en visio.">
+<!--@head-->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
 <style>
   /* ponytail: system fonts only, no Google Fonts (faster, and no GDPR issue in France) */
@@ -121,11 +120,11 @@
 </style>
 </head>
 <body>
-<div class="announce" id="announcement" hidden></div>
+<!--@announcement-->
 
 <div class="wrap">
   <nav>
-    <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 15c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg><span><span id="brand"></span><small id="title"></small></span></a>
+    <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 15c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg><span><span><!--@brand--></span><small><!--@title--></small></span></a>
     <ul>
       <li><a href="#specialites">Spécialités</a></li>
       <li><a href="#soins">Soins & tarifs</a></li>
@@ -137,15 +136,15 @@
 
   <header class="hero">
     <div>
-      <h1 id="heroTitle"></h1>
-      <p class="intro" id="intro"></p>
+      <h1><!--@heroTitle--></h1>
+      <p class="intro"><!--@intro--></p>
       <div class="cta">
-        <a class="btn booking" hidden>Prendre rendez-vous</a>
+        <!--@booking_hero-->
         <a class="btn light" href="#soins">Voir les soins</a>
       </div>
-      <p class="where">📍 <span id="location"></span></p>
+      <p class="where">📍 <!--@location--></p>
     </div>
-    <div class="portrait heroPortrait"></div>
+    <div class="portrait heroPortrait"><!--@portrait--></div>
   </header>
 </div>
 
@@ -156,7 +155,7 @@
       <h2>Un accompagnement doux et sur mesure</h2>
       <p class="lead">Chaque personne est unique. Ensemble, on cherche la cause plutôt que de masquer les symptômes, avec des méthodes naturelles.</p>
     </div>
-    <div class="values" id="values"></div>
+    <div class="values"><!--@values--></div>
   </section>
 
   <section id="specialites" class="wrap">
@@ -164,7 +163,7 @@
       <div class="eyebrow">Spécialités</div>
       <h2>Mes domaines d'expertise</h2>
     </div>
-    <div class="specialties" id="specialties"></div>
+    <div class="specialties"><!--@specialties--></div>
   </section>
 
   <section class="wrap">
@@ -173,7 +172,7 @@
       <h2>Comment ça se passe ?</h2>
       <p class="lead">En cabinet ou en visio, depuis chez vous.</p>
     </div>
-    <ol class="steps" id="steps"></ol>
+    <ol class="steps"><!--@steps--></ol>
   </section>
 
   <section id="soins" class="bg-alt">
@@ -182,8 +181,8 @@
         <div class="eyebrow">Soins & tarifs</div>
         <h2>Ce que je vous propose</h2>
       </div>
-      <div id="services"></div>
-      <p class="center" style="margin-top:3rem"><a class="btn booking" hidden>Réserver en ligne</a></p>
+      <div><!--@services--></div>
+      <p class="center" style="margin-top:3rem"><!--@booking_services--></p>
     </div>
   </section>
 
@@ -192,17 +191,17 @@
       <div class="eyebrow">Témoignages</div>
       <h2 style="margin-bottom:3rem">Elles en parlent</h2>
     </div>
-    <div class="testimonials" id="testimonials"></div>
+    <div class="testimonials"><!--@testimonials--></div>
   </section>
 
   <section id="a-propos" class="bg-alt">
     <div class="wrap about">
-      <div class="portrait" id="aboutPortrait"></div>
+      <div class="portrait"><!--@portrait--></div>
       <div>
         <div class="eyebrow">Qui suis-je ?</div>
-        <h2 id="aboutTitle"></h2>
-        <div id="about" style="margin-top:1.5rem"></div>
-        <p class="credentials" id="credentials"></p>
+        <h2><!--@aboutTitle--></h2>
+        <div style="margin-top:1.5rem"><!--@about--></div>
+        <p class="credentials"><!--@credentials--></p>
       </div>
     </div>
   </section>
@@ -211,89 +210,23 @@
     <div class="eyebrow">Contact</div>
     <h2>On se rencontre ?</h2>
     <div class="links">
-      <a id="phone"></a>
-      <a id="email"></a>
+      <!--@contact_links-->
     </div>
-    <a class="btn booking" hidden>Prendre rendez-vous en ligne</a>
+    <!--@booking_contact-->
   </section>
 </main>
 
 <footer class="wrap">
-  <p id="disclaimer"></p>
-  <p>© <span id="year"></span> <span id="footerBrand"></span></p>
+  <p><!--@disclaimer--></p>
+  <p>© <!--@year--> <!--@brand--></p>
 </footer>
 
 <a href="#" class="to-top" aria-label="Revenir en haut de la page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 
 <script>
-// ponytail: content loaded in the browser, no build step. Google renders JS fine;
-// move to Eleventy/Astro if SEO ever needs server-rendered HTML.
 // Back-to-top arrow appears once the visitor has scrolled past the first screen
 const toTop = document.querySelector('.to-top');
 addEventListener('scroll', () => toTop.classList.toggle('show', scrollY > innerHeight * .6), { passive: true });
-
-const SPROUT ='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><path d="M12 22V10"/><path d="M12 10C12 5 15.5 2 21 2c0 5-3.5 8-9 8z"/><path d="M12 14c0-3.5-3-6.5-9-6.5 0 3.5 3 6.5 9 6.5z"/></svg>';
-
-fetch('content.json', { cache: 'no-cache' }).then(r => r.json()).then(c => {
-  const $ = id => document.getElementById(id);
-  const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
-
-  ['brand', 'title', 'heroTitle', 'intro', 'location', 'aboutTitle', 'credentials', 'disclaimer']
-    .forEach(k => { $(k).textContent = c[k] || ''; });
-  $('footerBrand').textContent = c.brand;
-  $('year').textContent = new Date().getFullYear();
-  if (c.announcement) { $('announcement').textContent = c.announcement; $('announcement').hidden = false; }
-
-  $('phone').textContent = c.phone;
-  $('phone').href = 'tel:' + (c.phone || '').replace(/\s/g, '');
-  $('email').textContent = c.email;
-  $('email').href = 'mailto:' + c.email;
-  if (c.bookingUrl) document.querySelectorAll('.booking').forEach(a => { a.href = c.bookingUrl; a.hidden = false; });
-
-  // Photo, or a sprout drawing until she uploads one
-  const portrait = (box, src) => {
-    if (src) { const img = el('img'); img.src = src; img.alt = c.name; box.append(img); } else box.innerHTML = SPROUT;
-  };
-  portrait(document.querySelector('.heroPortrait'), c.aboutImage);
-  portrait($('aboutPortrait'), c.aboutImage);
-
-  (c.values || []).forEach(v => { const d = el('div'); d.append(el('h3', v.title), el('p', v.text)); $('values').append(d); });
-  (c.steps || []).forEach(s => { const li = el('li'); li.append(el('h3', s.title), el('p', s.text)); $('steps').append(li); });
-  (c.specialties || []).forEach(s => { const d = el('div', '', 'specialty'); d.append(el('h3', s.title), el('p', s.text)); $('specialties').append(d); });
-  (c.about || '').split(/\n\s*\n/).forEach(t => $('about').append(el('p', t)));
-
-  // Services grouped by category, in the order they appear
-  const groups = {};
-  (c.services || []).forEach(s => (groups[s.category || 'Autres'] ||= []).push(s));
-  Object.entries(groups).forEach(([cat, list]) => {
-    const g = el('div', '', 'group'), grid = el('div', '', 'services');
-    g.append(el('h3', cat), grid);
-    list.forEach(s => {
-      // Card is a link when there's a booking URL (per-service link first, else the general one)
-      const url = s.bookingUrl || c.bookingUrl;
-      const card = el(url ? 'a' : 'article', '', 'service'), body = el('div'), meta = el('div', '', 'meta');
-      if (url) {
-        card.href = url; card.target = '_blank'; card.rel = 'noopener';
-        card.setAttribute('aria-label', `Réserver : ${s.title}, ${s.price}`);
-        const book = el('span', '', 'book');
-        book.append(el('span', `Réserver ce soin · ${s.price}`), el('span', '→', 'arrow'));
-        card.append(book);
-      }
-      if (s.image) { const img = el('img'); img.src = s.image; img.alt = s.title; card.append(img); }
-      meta.append(el('span', s.duration), el('span', s.price, 'price'));
-      body.append(el('h4', s.title), el('p', s.description), meta);
-      card.append(body);
-      grid.append(card);
-    });
-    $('services').append(g);
-  });
-
-  (c.testimonials || []).forEach(t => {
-    const f = el('figure');
-    f.append(el('blockquote', t.text), el('figcaption', '— ' + t.name));
-    $('testimonials').append(f);
-  });
-});
 </script>
 </body>
 </html>
