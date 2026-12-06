@@ -1,0 +1,65 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Mon site
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - { name: brand, label: "Nom du site", type: string }
+      - { name: name, label: "Prénom et nom", type: string }
+      - { name: title, label: "Métier", type: string }
+      - { name: location, label: "Où (ville, visio…)", type: string }
+      - { name: announcement, label: "Bandeau d'annonce en haut (promo, vacances… laisser vide pour le cacher)", type: string }
+      - { name: heroTitle, label: "Grande phrase d'accueil", type: string }
+      - { name: intro, label: "Texte d'accueil", type: text }
+      - { name: bookingUrl, label: "Lien de prise de rendez-vous", type: string }
+      - name: values
+        label: Mes valeurs (3 idéalement)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: text, label: "Texte", type: text }
+      - { name: highlightTitle, label: "Ma spécialité — titre", type: string }
+      - { name: highlight, label: "Ma spécialité — texte", type: text }
+      - name: steps
+        label: Comment ça se passe (étapes)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: text, label: "Texte", type: text }
+      - name: services
+        label: Soins & tarifs
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Catégorie
+            type: select
+            options:
+              values: [Naturopathie, Soins du corps, Combinés]
+          - { name: title, label: "Nom du soin", type: string }
+          - { name: description, label: "Description", type: text }
+          - { name: duration, label: "Durée et lieu (ex : 1h · cabinet ou visio)", type: string }
+          - { name: price, label: "Tarif", type: string }
+          - { name: image, label: "Photo (facultatif)", type: image }
+          - { name: bookingUrl, label: "Lien de réservation pour ce soin (facultatif, sinon le lien général)", type: string }
+      - name: testimonials
+        label: Témoignages
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Prénom", type: string }
+          - { name: text, label: "Témoignage", type: text }
+      - { name: aboutTitle, label: "À propos — titre", type: string }
+      - { name: about, label: "À propos — texte (une ligne vide entre les paragraphes)", type: text }
+      - { name: aboutImage, label: "Ma photo", type: image }
+      - { name: credentials, label: "Affiliations / labels", type: string }
+      - { name: phone, label: "Téléphone", type: string }
+      - { name: email, label: "E-mail", type: string }
+      - { name: disclaimer, label: "Mention légale (bas de page)", type: text }

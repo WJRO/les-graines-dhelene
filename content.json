@@ -1,0 +1,46 @@
+{
+  "brand": "Les Graines d'Hélène",
+  "name": "Hélène Antunes",
+  "title": "Naturopathe, réflexologue & praticienne en massages bien-être",
+  "location": "À La Réunion et partout en visio",
+  "announcement": "",
+  "heroTitle": "Prendre soin de soi, comme on prend soin d'un jardin.",
+  "intro": "Naturopathie, réflexologie et massages pour retrouver de l'énergie, un sommeil apaisé et une alimentation qui vous ressemble. Avec douceur, à votre rythme, dans le respect de vos convictions.",
+  "bookingUrl": "https://calendly.com/lesgrainesdhelene",
+  "values": [
+    { "title": "Sans jugement", "text": "Votre histoire, vos convictions, votre rythme. Mes conseils s'adaptent à votre vie, pas l'inverse." },
+    { "title": "Une approche globale", "text": "Alimentation, sommeil, stress, émotions : on regarde l'ensemble pour comprendre ce qui se joue en profondeur." },
+    { "title": "Vers votre autonomie", "text": "Mon but : vous transmettre des clés simples pour prendre soin de vous, durablement et par vous-même." }
+  ],
+  "highlightTitle": "Végétaliser son assiette, sereinement",
+  "highlight": "C'est ma spécialité. Vous souhaitez réduire les produits d'origine animale, ou vous êtes déjà végétarien·ne ou végan·e et voulez une alimentation équilibrée, gourmande et sans carences ? Je vous accompagne de A à Z : de votre assiette à votre digestion, en passant par la gestion du stress. Avec des idées concrètes et des recettes.",
+  "steps": [
+    { "title": "Le bilan de vitalité", "text": "1h30 en cabinet ou en visio pour faire connaissance : votre demande, votre hygiène de vie, votre alimentation, votre sommeil, votre niveau de stress." },
+    { "title": "Votre programme personnalisé", "text": "Sous 48 heures, vous recevez par e-mail des conseils concrets, adaptés à vos besoins et à vos convictions." },
+    { "title": "Un lien qui continue", "text": "Je reste disponible par e-mail pendant un mois. Une séance de suivi, au moins 6 semaines plus tard, permet d'ajuster ensemble." }
+  ],
+  "services": [
+    { "category": "Naturopathie", "title": "Première séance — adulte", "description": "Le bilan de vitalité complet et votre programme d'hygiène de vie personnalisé, envoyé sous 48 h. Échanges par e-mail pendant un mois.", "duration": "1h30 · cabinet ou visio", "price": "90 €", "image": "" },
+    { "category": "Naturopathie", "title": "Première séance — enfant", "description": "Un bilan adapté aux plus jeunes et à leur famille, avec des conseils simples à mettre en place au quotidien.", "duration": "1h · cabinet ou visio", "price": "60 €", "image": "" },
+    { "category": "Naturopathie", "title": "Séance de suivi", "description": "On fait le point sur votre programme, les réactions de votre corps, l'évolution de votre vitalité, et on ajuste ensemble.", "duration": "1h · cabinet ou visio", "price": "70 €", "image": "" },
+    { "category": "Naturopathie", "title": "Bilan alimentation", "description": "À partir d'un petit journal alimentaire tenu en amont, on rééquilibre ou on végétalise votre assiette, avec des idées concrètes.", "duration": "1h · cabinet ou visio", "price": "60 €", "image": "" },
+    { "category": "Soins du corps", "title": "Réflexologie énergétique chinoise", "description": "Stimulation des zones réflexes des pieds, des mains ou du visage, complétée par de la digitopuncture. Un vrai moment de lâcher-prise.", "duration": "1h · en cabinet", "price": "70 €", "image": "" },
+    { "category": "Soins du corps", "title": "Massage Amma assis", "description": "Massage japonais pratiqué habillé·e, sur chaise ergonomique : dos, épaules, bras, nuque, tête. Vous en ressortez à la fois détendu·e et dynamisé·e.", "duration": "20 min · en cabinet ou en entreprise", "price": "25 €", "image": "" },
+    { "category": "Soins du corps", "title": "Massage californien", "description": "Massage enveloppant à l'huile, aux longs mouvements fluides, pour une détente profonde du corps et de l'esprit.", "duration": "en cabinet", "price": "Sur demande", "image": "" },
+    { "category": "Combinés", "title": "Suivi naturopathie & réflexologie", "description": "Le point sur votre programme d'hygiène de vie, puis une séance de réflexologie plantaire, palmaire ou du visage.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
+    { "category": "Combinés", "title": "Suivi naturopathie & Amma assis", "description": "Le point sur votre programme d'hygiène de vie, puis un massage Amma assis pour relâcher les tensions.", "duration": "1h30 · en cabinet", "price": "90 €", "image": "" },
+    { "category": "Combinés", "title": "Amma assis & réflexologie palmaire", "description": "Le combo gagnant pour être détendu·e jusqu'au bout des doigts, sur chaise ergonomique.", "duration": "1h · en cabinet", "price": "60 €", "image": "" }
+  ],
+  "testimonials": [
+    { "name": "Mathilde", "text": "Super séance en ligne avec Hélène, qui est très à l'écoute et bienveillante. Elle m'a donné plein de bons conseils et des idées de recettes pour équilibrer au mieux mon alimentation végétarienne, ainsi que des solutions pour prévenir mes allergies printanières et des conseils pour gérer mon anxiété." },
+    { "name": "Maëva", "text": "Elle a su prendre le temps de me conseiller et répondre au mieux à mes attentes et besoins en restant attentive et bienveillante. Elle m'a transmis des clés concernant mon hygiène de vie en général (alimentation, gestion du stress et des émotions, énergie, santé de la peau…). Son suivi est très complet, je la recommande à 100 % !" },
+    { "name": "Florence", "text": "Hélène a aidé ma fille de 17 ans qui avait de gros soucis d'alimentation et de gestion du stress. Grâce à ses conseils, ma fille a vu une nette amélioration. Hélène est très à l'écoute et sait adapter sa prise en charge aux besoins de chacun. Je recommande vivement." }
+  ],
+  "aboutTitle": "Bonjour, moi c'est Hélène",
+  "about": "J'aime les autres, et j'aime quand les autres se sentent bien. C'est sans doute ce qui m'a menée vers la naturopathie.\n\nÉducatrice de jeunes enfants de formation, j'ai d'abord transmis aux tout-petits les bases d'une bonne hygiène de vie. Mon intérêt pour les huiles essentielles, les fleurs de Bach et l'alimentation a fait le reste : sur le conseil d'une kiné, j'ai découvert la naturopathie, et j'ai su que c'était ma voie.\n\nFormée chez ADNR Formations en naturopathie, phytothérapie, aromathérapie, gemmothérapie, fleurs de Bach, micronutrition, réflexologie et massages Amma assis et californien, je continue d'apprendre chaque jour.\n\nAprès quatre belles années à Lyon, je vous accueille désormais à La Réunion, et partout en visio. J'interviens aussi en ateliers pour des entreprises et des associations.",
+  "aboutImage": "",
+  "credentials": "Partenaire du Syndicat des Professionnels de la Naturopathie (SPN) · Membre du collectif Enfance Made in France",
+  "phone": "07 83 24 92 58",
+  "email": "contact@lesgrainesdhelene.com",
+  "disclaimer": "La naturopathie, la réflexologie et les massages bien-être sont des approches complémentaires : elles ne remplacent en aucun cas un avis ou un traitement médical. Aucun diagnostic n'est posé et aucun traitement en cours n'est modifié."
+}
